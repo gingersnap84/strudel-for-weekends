@@ -11,7 +11,7 @@ setcpm(131.3/4)
 // This is just for experimenting. I don't have the rights to use this I guess. We can remove it, it will still sound okay.
 samples({
   vox: 'ray_vocals.wav'
-}, 'https://raw.githubusercontent.com/gingersnap84/ray_vocals/main/samples/')
+}, 'https://raw.githubusercontent.com/gingersnap84/strudel-for-weekends/main/samples/')
 
 // notes copied from https://www.hooktheory.com/theorytab/view/the-lemonheads/its-a-shame-about-ray
 // the drums based on https://www.songsterr.com/a/wsa/lemonheads-its-a-shame-about-ray-drum-tab-s444331

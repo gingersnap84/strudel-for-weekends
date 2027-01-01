@@ -109,4 +109,4 @@ arrange(
     arp(secondBass, 2, 0.15),
     bass(secondBass, 0.2)
   )]
-)
+).color("pink white").punchcard({labels:1, fill:0})

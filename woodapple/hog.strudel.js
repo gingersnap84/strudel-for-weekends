@@ -68,4 +68,4 @@ arrange(
   [8, verse(0.7, 0.85, 0.55)],
   [8, stack(firstTheme.gain(0.5), bass, noise)],
   [4, stack(chorusFade, lowPad(endChords).gain(0.07))]
-)
+).color("pink white").punchcard({vertical: 1, flipTime: 1, stroke: 1, strokeActive: 1, fillActive: 1})

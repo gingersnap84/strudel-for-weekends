@@ -123,7 +123,7 @@ const acousticGuitar = (chords, hits) => chords
 
 const bassGuitar = (notes) => notes
 .s("gm_electric_guitar_clean")
-.hpf(80).lpf(4000)
+.lpf(1000)
 .release(0.4)
 .gain(0.5).room(0.3).size(2)
 

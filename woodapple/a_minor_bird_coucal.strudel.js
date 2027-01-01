@@ -76,4 +76,4 @@ stack(
       [8, stack(blips, stomp, chirp, coucal)],
       [8, stack(whop, grr, stomp, coucal)],
     )
-)
+).spectrum()

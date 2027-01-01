@@ -3,6 +3,7 @@
  * @url https://strudel.cc
  * @details © 2026 Gingersnap · ℗ 2026 Gingersnap
  */
+await initHydra({ feedStrudel: 1 })
 
 setcpm(128/4)
 
@@ -247,4 +248,5 @@ arrange(
     subBass(chorusRoots).gain(0.4),
     dropDrums
   )]
-)._pianoroll().spectrum()
+)._pianoroll()
+
