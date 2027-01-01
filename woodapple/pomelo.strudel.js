@@ -7,6 +7,12 @@ await initHydra({ feedStrudel: 1 })
 
 setcpm(128/4)
 
+src(s0)
+.repeat(H("<0 1 2>"))
+.color(0.3, 0.2, 0.1)
+.blend(o0, 0.75)
+.out(o0)
+
 const introChords = n("<[0,2,4] [5,7,9] [2,4,6] [5,7,9] [0,2,4] [5,7,9] [2,4,6] [5,7,9]>")
 .scale("C2:minor")
 
@@ -248,5 +254,5 @@ arrange(
     subBass(chorusRoots).gain(0.4),
     dropDrums
   )]
-)._pianoroll()
+).pianoroll()
 

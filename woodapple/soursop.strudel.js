@@ -3,8 +3,15 @@
  * @url https://strudel.cc
  * @details © 2026 Gingersnap · ℗ 2026 Gingersnap
  */
+await initHydra({ feedStrudel: 1 })
 
 setcpm(131/4)
+
+src(s0)
+.kaleid(H("<2 4 6>"))
+.color(0.1, 0.2, 0.3)
+.blend(o0, 0.75)
+.out(o0)
 
 const introChords = n(`<
   [5,7,9,11]
@@ -182,4 +189,4 @@ arrange(
     bassGuitar(n("<0 ~ ~>").scale("A1:major")),
     endDrums
   )]
-)._pianoroll()
+).pianoroll()

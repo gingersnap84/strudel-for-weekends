@@ -30,7 +30,7 @@ const noise = (level) => freq(noiseStruct)
 .gain(perlin.range(0.3, 1).slow(2).mul(level))
 
 const blips = freq(blipStruct)
-.s("sin")
+.s("sine")
 .attack(0.003).decay(perlin.range(0.12, 0.3)).sustain(0).release(0.05)
 .delay(0.12).delaytime(1/6).delayfeedback(0.2)
 .gain(0.7).room(0.2).size(2)
